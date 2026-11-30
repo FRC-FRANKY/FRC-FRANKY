@@ -1,8 +1,6 @@
-<!-- ===================== HEADER ===================== -->
+# ===================== HEADER =====================
 
 <div align="center">
-
-
 
 <br><br>
 
@@ -57,9 +55,7 @@ I continuously improve my skills by exploring new frameworks, best practices, an
 ## Languages
 
 <p align="left">
-
 <img src="https://skillicons.dev/icons?i=cs,js,html,css,cpp,java,php"/>
-
 </p>
 
 ---
@@ -67,9 +63,7 @@ I continuously improve my skills by exploring new frameworks, best practices, an
 ## Frontend
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=react,vite,bootstrap,tailwind"/>
-
 </p>
 
 ---
@@ -77,9 +71,7 @@ I continuously improve my skills by exploring new frameworks, best practices, an
 ## Backend
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=dotnet,nodejs,firebase"/>
-
 </p>
 
 ---
@@ -87,9 +79,7 @@ I continuously improve my skills by exploring new frameworks, best practices, an
 ## Database
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=mysql,sqlite"/>
-
 </p>
 
 ---
@@ -97,9 +87,7 @@ I continuously improve my skills by exploring new frameworks, best practices, an
 ## Tools
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,visualstudio"/>
-
 </p>
 
 ---
@@ -117,6 +105,18 @@ I continuously improve my skills by exploring new frameworks, best practices, an
 | Firebase | ████████░░ 80% |
 | Responsive Design | ██████████ 95% |
 | Git & GitHub | ████████░░ 85% |
+
+---
+
+# 🔥 GitHub Contribution Streak
+
+<div align="center">
+
+<a href="https://git.io/streak-stats">
+<img src="https://github-readme-streak-stats.herokuapp.com?user=FRC-FRANKY&theme=sakura-x" alt="Frank Oliver Bentoy's GitHub Streak" />
+</a>
+
+</div>
 
 ---
 
@@ -164,7 +164,7 @@ An event management platform that allows users to create, organize, and manage e
 
 - React
 - Kotlin For Mobile
--Nodejs
+- Node.js
 
 ---
 
@@ -227,7 +227,7 @@ Developed academic and personal software projects involving:
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="https://github.com/FRC_FRANKY">
+<a href="https://github.com/FRC-FRANKY">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
@@ -241,7 +241,7 @@ Developed academic and personal software projects involving:
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=FRC_FRANKY&style=for-the-badge&color=0e75b6)
+![](https://komarev.com/ghpvc/?username=FRC-FRANKY&style=for-the-badge&color=0e75b6)
 
 ### ⭐ "Great software begins with curiosity, grows through discipline, and succeeds through continuous learning."
 
