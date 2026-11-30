@@ -21,12 +21,15 @@
 ---
 
 # 👋 About Me
+Engineering With Code, Creativity & AI Acceleration
+An editorial overview of my technical journey, industry foundations, and AI-powered product development mindset.
 
-I'm **Frank Oliver Bentoy**, an aspiring **Front-End & Full Stack Web Developer** passionate about creating modern, responsive, and user-friendly applications.
+"Building modern digital experiences through code, creativity, and artificial intelligence."
+I am an Information Technology graduate from the University of Cebu specializing in modern web engineering and AI-driven development. I focus on building intuitive, responsive, and performant digital applications where traditional programming rigor meets the acceleration of artificial intelligence.
 
-I enjoy transforming UI designs into interactive web experiences while also building robust backend systems. My projects focus on real-world solutions such as booking systems, administration systems, event management, and IoT applications.
+Throughout my industry internship at El-Ventures Company and real-world project deployments, I engineered enterprise administrative tools, appointment systems, and public transit platforms with React, Node.js, C#, and cloud databases. I leverage AI tools to rapidly prototype, debug edge cases, optimize component architecture, and refactor code without compromising structural maintainability.
 
-I continuously improve my skills by exploring new frameworks, best practices, and clean architecture principles.
+To me, AI is a powerful force multiplier—a strategic development partner rather than a replacement for core engineering fundamentals. By pairing solid fundamentals in frontend architectures, backend services, and database design with intelligent workflows, I deliver high-impact digital solutions with greater speed, precision, and polish.
 
 ---
 
